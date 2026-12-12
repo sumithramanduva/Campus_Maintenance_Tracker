@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Campus Maintenance Tracker API
 
 ## 1. Project Overview
@@ -64,3 +65,6 @@ All main API operations were tested successfully using Postman. MySQL records we
 
 ## 9. Project Outcome
 Successfully developed and tested a Flask REST API integrated with MySQL for managing campus maintenance requests.
+=======
+# Campus_Maintenance_Tracker
+>>>>>>> 27ed021d39e5def174ed15ebbfab988ae88e6d3d
